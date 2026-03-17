@@ -14,3 +14,8 @@ Make the right choice to find the treasure.
 - Follow the prompts in the terminal
 - type your choices (left/right, wait/swim, etc.)
 - Try to reach the treasure without losing
+
+**What I Learned**
+- Using conditional statements (if/else)
+- Taking user input with input()
+- Building simple game logic
